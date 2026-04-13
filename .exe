@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlueVex Gutter Co. | Ohio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins',sans-serif; }
+
+body { background:#0b0f17; color:#fff; }
+
+header {
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+background:#0b0f17;
+position:sticky;
+top:0;
+}
+
+header img { height:55px; }
+
+nav a {
+margin-left:20px;
+text-decoration:none;
+color:#aaa;
+}
+
+nav a:hover { color:#2da7ff; }
+
+.hero {
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(180deg,#111827,#0b0f17);
+animation:fadeIn 1.5s ease;
+}
+
+.hero h1 {
+font-size:48px;
+color:#2da7ff;
+}
+
+.hero p {
+margin-top:10px;
+color:#bbb;
+}
+
+.btn {
+margin-top:25px;
+padding:15px 30px;
+background:#2da7ff;
+color:#000;
+border-radius:6px;
+text-decoration:none;
+font-weight:600;
+}
+
+.section {
+padding:80px 20px;
+text-align:center;
+}
+
+.services {
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+margin-top:40px;
+}
+
+.card {
+width:260px;
+background:#111827;
+padding:25px;
+border-radius:12px;
+transition:0.3s;
+}
+
+.card:hover {
+transform:translateY(-10px) scale(1.03);
+}
+
+.card h3 { color:#2da7ff; margin-bottom:10px; }
+
+.booking {
+background:#111827;
+padding:60px 20px;
+}
+
+form {
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input, textarea {
+padding:12px;
+border:none;
+border-radius:6px;
+}
+
+button {
+padding:15px;
+background:#2da7ff;
+border:none;
+font-weight:bold;
+cursor:pointer;
+}
+
+.call-btn {
+position:fixed;
+bottom:20px;
+right:20px;
+background:#2da7ff;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+}
+
+footer {
+text-align:center;
+padding:20px;
+color:#666;
+}
+
+@keyframes fadeIn {
+from { opacity:0; transform:translateY(20px); }
+to { opacity:1; transform:translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="logo.png">
+<nav>
+<a href="#services">Services</a>
+<a href="#booking">Book</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>BlueVex Gutter Co.</h1>
+<p>Keeping Ohio Homes Water-Safe</p>
+<a href="#booking" class="btn">Book Now</a>
+</section>
+
+<section class="section" id="services">
+<h2>Our Services</h2>
+
+<div class="services">
+<div class="card">
+<h3>Gutter Cleaning</h3>
+<p>Remove debris and restore proper water flow.</p>
+</div>
+
+<div class="card">
+<h3>Repairs</h3>
+<p>Fix leaks, sagging, and damaged gutters.</p>
+</div>
+
+<div class="card">
+<h3>Downspouts</h3>
+<p>Clear blockages and improve drainage.</p>
+</div>
+</div>
+</section>
+
+<section class="booking" id="booking">
+<h2>Book a Service</h2>
+
+<form action="https://formsubmit.co/your@email.com" method="POST">
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="tel" name="phone" placeholder="Phone Number" required>
+<input type="text" name="address" placeholder="Address">
+<textarea name="details" placeholder="Describe your job"></textarea>
+<button type="submit">Request Quote</button>
+</form>
+</section>
+
+<a href="tel:1234567890" class="call-btn">Call Now</a>
+
+<footer>
+<p>© 2026 BlueVex Gutter Co. | Ohio</p>
+</footer>
+
+</body>
+</html>                                   
